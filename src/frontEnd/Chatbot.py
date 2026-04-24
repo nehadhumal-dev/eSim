@@ -9,6 +9,7 @@ from PyQt5.QtWidgets import (
     QFileDialog, QDialog, QListWidget, QListWidgetItem, QFrame,
     QScrollArea, QSlider, QInputDialog
 )
+
 from PyQt5.QtCore import QTimer, Qt, pyqtSignal, QSize
 from PyQt5.QtGui import QTextCursor, QKeyEvent, QDragEnterEvent, QDropEvent
 from configuration.Appconfig import Appconfig
