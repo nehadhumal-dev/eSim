@@ -26,4 +26,3 @@ zipp==3.20.2
 setuptools>=57.5.0,<58
 wheel
 PyQtWebEngine
-# Copilot AI deps: pip install -r requirements-copilot.txt
